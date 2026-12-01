@@ -1,14 +1,14 @@
 # go-geolocation
 
-[![CI](https://github.com/rumendamyanov/go-geolocation/actions/workflows/ci.yml/badge.svg)](https://github.com/rumendamyanov/go-geolocation/actions/workflows/ci.yml)
-![CodeQL](https://github.com/rumendamyanov/go-geolocation/actions/workflows/github-code-scanning/codeql/badge.svg)
-![Dependabot](https://github.com/rumendamyanov/go-geolocation/actions/workflows/dependabot/dependabot-updates/badge.svg)
-[![codecov](https://codecov.io/gh/rumendamyanov/go-geolocation/branch/master/graph/badge.svg)](https://codecov.io/gh/rumendamyanov/go-geolocation)
+[![CI](https://github.com/RumenDamyanov/go-geolocation/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/go-geolocation/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/RumenDamyanov/go-geolocation/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/RumenDamyanov/go-geolocation/actions/workflows/github-code-scanning/codeql)
+[![Dependabot](https://github.com/RumenDamyanov/go-geolocation/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/RumenDamyanov/go-geolocation/actions/workflows/dependabot/dependabot-updates)
+[![codecov](https://codecov.io/gh/RumenDamyanov/go-geolocation/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/go-geolocation)
 [![Go Report Card](https://goreportcard.com/badge/go.rumenx.com/geolocation?)](https://goreportcard.com/report/go.rumenx.com/geolocation)
 [![Go Reference](https://pkg.go.dev/badge/go.rumenx.com/geolocation.svg)](https://pkg.go.dev/go.rumenx.com/geolocation)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/rumendamyanov/go-geolocation/blob/master/LICENSE.md)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/RumenDamyanov/go-geolocation/blob/master/LICENSE.md)
 
-A framework-agnostic Go module for geolocation, inspired by [php-geolocation](https://github.com/RumenDamyanov/php-geolocation). Provides core geolocation features and adapters for popular Go web frameworks.
+A framework-agnostic Go module for reading Cloudflare country headers and parsing the client. The PHP package is [php-geolocation](https://github.com/RumenDamyanov/php-geolocation). There is no npm package. This module does not look up a city, region, or coordinates. `LookupIP` returns the IP you pass and does not geocode it.
 
 ## Features
 
@@ -364,6 +364,8 @@ fmt.Printf("Screen: %dx%d\n", resolution.Width, resolution.Height)
 
 ## Testing
 
+`make quality` runs `go vet` and `go test`. Guides live in the [wiki](https://github.com/RumenDamyanov/go-geolocation/wiki).
+
 Run all tests:
 
 ```sh
@@ -399,7 +401,7 @@ You can extract all available information in a single handler:
 import (
     "fmt"
     "net/http"
-    "github.com/rumendamyanov/go-geolocation"
+    "go.rumenx.com/geolocation"
 )
 
 func handler(w http.ResponseWriter, r *http.Request) {
@@ -419,7 +421,7 @@ You can create your own middleware to attach all info to the request context:
 import (
     "context"
     "net/http"
-    "github.com/rumendamyanov/go-geolocation"
+    "go.rumenx.com/geolocation"
 )
 
 type contextKey struct{}
@@ -447,7 +449,7 @@ You can return all extracted info as JSON in your API endpoints for debugging or
 import (
     "encoding/json"
     "net/http"
-    "github.com/rumendamyanov/go-geolocation"
+    "go.rumenx.com/geolocation"
 )
 
 func apiHandler(w http.ResponseWriter, r *http.Request) {
