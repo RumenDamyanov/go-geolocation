@@ -8,7 +8,9 @@
 [![Go Reference](https://pkg.go.dev/badge/go.rumenx.com/geolocation.svg)](https://pkg.go.dev/go.rumenx.com/geolocation)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/RumenDamyanov/go-geolocation/blob/master/LICENSE.md)
 
-A framework-agnostic Go module for reading Cloudflare country headers and parsing the client. The PHP package is [php-geolocation](https://github.com/RumenDamyanov/php-geolocation). There is no npm package. This module does not look up a city, region, or coordinates. `LookupIP` returns the IP you pass and does not geocode it.
+A framework-agnostic Go module for reading Cloudflare country headers and parsing the client. The PHP package is [php-geolocation](https://github.com/RumenDamyanov/php-geolocation) and the Rust crate is [rust-geolocation](https://github.com/RumenDamyanov/rust-geolocation). There is no npm package. This module does not look up a city, region, or coordinates. `LookupIP` returns the IP you pass and does not geocode it.
+
+Other Go modules: [go-chatbot](https://github.com/RumenDamyanov/go-chatbot), [go-feed](https://github.com/RumenDamyanov/go-feed), [go-sitemap](https://github.com/RumenDamyanov/go-sitemap), and [go-vcard](https://github.com/RumenDamyanov/go-vcard).
 
 ## Features
 
