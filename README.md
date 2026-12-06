@@ -489,6 +489,6 @@ If you find this project helpful, please consider:
 
 - ⭐ Starring the repository
 - 📝 Reporting issues or suggesting features
-- 💝 Supporting via [GitHub Sponsors](FUNDING.md)
+- 💝 Supporting via [Liberapay](FUNDING.md)
 
 For detailed support information, see [FUNDING.md](FUNDING.md).
